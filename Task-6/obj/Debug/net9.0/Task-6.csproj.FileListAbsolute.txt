@@ -1,0 +1,14 @@
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\bin\Debug\net9.0\Task-6.exe
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\bin\Debug\net9.0\Task-6.deps.json
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\bin\Debug\net9.0\Task-6.runtimeconfig.json
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\bin\Debug\net9.0\Task-6.dll
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\bin\Debug\net9.0\Task-6.pdb
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\Task-6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\Task-6.AssemblyInfoInputs.cache
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\Task-6.AssemblyInfo.cs
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\Task-6.csproj.CoreCompileInputs.cache
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\Task-6.dll
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\refint\Task-6.dll
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\Task-6.pdb
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\Task-6.genruntimeconfig.cache
+C:\Users\danga\OneDrive\Desktop\Workshop-4\WorkShop\Task-6\obj\Debug\net9.0\ref\Task-6.dll
